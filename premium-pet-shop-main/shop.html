@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Premium Pet Supplies - Organic dog food, cat trees, chew toys, comfortable pet beds and accessories at Paw Haven.">
+  <title>Shop Pet Supplies - Paw Haven</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg">
+  <link rel="shortcut icon" href="assets/images/logo/favicon.svg" type="image/x-icon">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.svg">
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Theme Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. HEADER / NAVBAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light py-2">
+        <!-- Paw Haven Brand Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="assets/images/logo/logo.svg" alt="Paw Haven" class="navbar-brand-logo" width="165" height="42">
+        </a>
+
+        <!-- Top Header Action Controls (Fixed & Always Visible on Top in Mobile & Desktop) -->
+        <div class="header-actions-wrap d-flex align-items-center gap-1 gap-sm-2 order-lg-3 ms-auto ms-lg-0">
+          <!-- Search Trigger -->
+          <a href="shop.html" class="header-action-btn" title="Search Products" aria-label="Search Products">
+            <i class="bi bi-search"></i>
+          </a>
+
+          <!-- Cart Offcanvas Trigger -->
+          <button type="button" class="header-action-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" title="Shopping Cart" aria-label="Shopping Cart">
+            <i class="bi bi-bag"></i>
+            <span class="header-action-badge cart-badge-count">2</span>
+          </button>
+
+          <!-- RTL / LTR Toggle -->
+          <button type="button" class="header-action-btn rtl-toggle-btn" title="Toggle RTL / LTR" aria-label="Toggle RTL / LTR">
+            <span class="rtl-badge">RTL</span>
+          </button>
+
+          <!-- Dark / Light Theme Toggle -->
+          <button type="button" class="header-action-btn theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+
+          <!-- User Sign In (Desktop / Tablet) -->
+          <a href="login.html" class="btn btn-primary btn-sm rounded-pill px-3 ms-1 d-none d-md-inline-flex align-items-center" title="Sign In">
+            <i class="bi bi-person-fill me-1"></i>
+            <span>Sign In</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle Button (Positioned at the end of the top row) -->
+          <button class="navbar-toggler border-0 shadow-none p-1 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+
+        <!-- Navigation Links Dropdown Menu -->
+        <div class="collapse navbar-collapse order-lg-2" id="navbarMain">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="index.html"><i class="bi bi-shop me-2"></i> Home 1 - Pet Store</a></li>
+                <li><a class="dropdown-item " href="index-2.html"><i class="bi bi-heart-pulse me-2"></i> Home 2 - Pet Care &amp; Vet</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="services.html"><i class="bi bi-grid me-2"></i> All Services</a></li>
+                <li><a class="dropdown-item " href="service-details.html"><i class="bi bi-scissors me-2"></i> Service Details</a></li>
+                <li><a class="dropdown-item" href="pricing.html"><i class="bi bi-tags me-2"></i> Service Pricing</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item active" href="shop.html"><i class="bi bi-bag-check me-2"></i> Product Catalog</a></li>
+                <li><a class="dropdown-item " href="product-details.html"><i class="bi bi-file-earmark-text me-2"></i> Product Details</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link " href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+          </ul>
+
+          <!-- Mobile Sign In Button Inside Dropdown -->
+          <div class="d-md-none pt-2 border-top mt-2">
+            <a href="login.html" class="btn btn-primary w-100 rounded-pill py-2" title="Sign In">
+              <i class="bi bi-person-fill me-1"></i> Sign In / Register
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <section class="bg-gray-100 py-5">
+    <div class="container text-center">
+      <h1 class="fw-extrabold mb-2">Pet Supplies & Essentials Catalog</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-center mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Shop</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Shop Main Catalog Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Filter Sidebar -->
+        <div class="col-lg-3">
+          <div class="card border rounded-4 p-4 shadow-sm">
+            <!-- Search Box -->
+            <div class="mb-4">
+              <h5 class="fw-bold mb-3">Search Catalog</h5>
+              <div class="input-group">
+                <input type="text" id="shop-search-input" class="form-control" placeholder="Search food, toys...">
+                <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+              </div>
+            </div>
+
+            <!-- Categories Filter -->
+            <div class="mb-4">
+              <h5 class="fw-bold mb-3">Categories</h5>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-all" value="all" checked>
+                <label class="form-check-label" for="cat-all">All Categories (13)</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-dog" value="dog">
+                <label class="form-check-label" for="cat-dog">Dog Food & Treats (4)</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-cat" value="cat">
+                <label class="form-check-label" for="cat-cat">Cat Care & Trees (3)</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-toys" value="toys">
+                <label class="form-check-label" for="cat-toys">Chew Toys & Games (3)</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-bed" value="bed">
+                <label class="form-check-label" for="cat-bed">Beds & Furniture (2)</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="shop-category-filter" id="cat-small-pet" value="small-pet">
+                <label class="form-check-label" for="cat-small-pet">Small Pets & Rabbits (1)</label>
+              </div>
+            </div>
+
+            <!-- Price Range Filter -->
+            <div class="mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="fw-bold mb-0">Max Price</h5>
+                <span class="text-primary fw-bold" id="price-range-val">₹5,000</span>
+              </div>
+              <input type="range" class="form-range" id="price-range-slider" min="500" max="6000" step="100" value="5000">
+              <div class="d-flex justify-content-between text-muted small">
+                <span>₹500</span>
+                <span>₹6,000</span>
+              </div>
+            </div>
+
+            <!-- Promo Widget -->
+            <div class="bg-primary-light p-3 rounded-3 text-center">
+              <i class="bi bi-gift-fill text-primary fs-2 mb-2 d-block"></i>
+              <h6 class="fw-bold text-dark mb-1">Coupon: PAW20</h6>
+              <p class="text-muted small mb-0">Get 20% off your entire first order at checkout.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid Column -->
+        <div class="col-lg-9">
+          <!-- Top Sort & Results Bar -->
+          <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center bg-gray-100 p-3 rounded-3 mb-4 gap-3">
+            <div class="text-muted small">
+              Showing <span class="fw-bold text-dark" id="shop-results-count">12</span> verified pet products
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <label class="text-muted small text-nowrap">Sort By:</label>
+              <select class="form-select form-select-sm" id="shop-sort-select" style="width: auto;">
+                <option value="featured">Featured Picks</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name-az">Product Name A-Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Product Grid Container -->
+          <div class="row g-4" id="shop-product-grid">
+            <!-- 1. Royal Canin Adult Maxi Dry Dog Food -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="dog" data-title="Royal Canin Adult Maxi Dry Dog Food" data-price="2499">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80" alt="Royal Canin Adult Maxi Dry Dog Food">
+                  <div class="product-badges"><span class="badge-sale">-15% OFF</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="dog-food" data-name="Royal Canin Adult Maxi Dry Dog Food"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="dog-food" data-title="Royal Canin Adult Maxi Dry Dog Food" data-price="2499" data-category="Dog Food & Treats" data-image="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Dog Food &amp; Treats</span>
+                  <h3 class="product-title"><a href="product-details.html?id=dog-food">Royal Canin Adult Maxi Dry Dog Food</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="rating-count">(84)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹2,499</span><span class="old-price">₹2,899</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="dog-food" data-name="Royal Canin Adult Maxi Dry Dog Food" data-price="2499" data-image="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Multi-level Cat Scratching Tree -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="cat" data-title="Multi-level Cat Scratching Tree" data-price="3299">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=600&q=80" alt="Multi-level Cat Scratching Tree">
+                  <div class="product-badges"><span class="badge-popular">Popular</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="cat-care" data-name="Multi-level Cat Scratching Tree"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="cat-care" data-title="Multi-level Cat Scratching Tree" data-price="3299" data-category="Cat Care & Trees" data-image="https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Cat Care &amp; Trees</span>
+                  <h3 class="product-title"><a href="product-details.html?id=cat-care">Multi-level Cat Scratching Tree</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(112)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹3,299</span><span class="old-price">₹3,799</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="cat-care" data-name="Multi-level Cat Scratching Tree" data-price="3299" data-image="https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Orthopedic Memory Foam Pet Bed -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="bed" data-title="Orthopedic Memory Foam Pet Bed" data-price="1899">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80" alt="Orthopedic Memory Foam Pet Bed">
+                  <div class="product-badges"><span class="badge-sale">-20%</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="bedding" data-name="Orthopedic Memory Foam Pet Bed"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="bedding" data-title="Orthopedic Memory Foam Pet Bed" data-price="1899" data-category="Beds & Furniture" data-image="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Beds &amp; Furniture</span>
+                  <h3 class="product-title"><a href="product-details.html?id=bedding">Orthopedic Memory Foam Pet Bed</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(95)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹1,899</span><span class="old-price">₹2,399</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="bedding" data-name="Orthopedic Memory Foam Pet Bed" data-price="1899" data-image="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Natural Rubber Chew & Treat Toy -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="toys" data-title="Natural Rubber Chew & Treat Toy" data-price="799">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=600&q=80" alt="Natural Rubber Chew & Treat Toy">
+                  <div class="product-badges"><span class="badge-popular">Hot Pick</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="toys" data-name="Natural Rubber Chew & Treat Toy"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="toys" data-title="Natural Rubber Chew & Treat Toy" data-price="799" data-category="Chew Toys & Games" data-image="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Chew Toys &amp; Games</span>
+                  <h3 class="product-title"><a href="product-details.html?id=toys">Natural Rubber Chew &amp; Treat Toy</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="rating-count">(67)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹799</span><span class="old-price">₹999</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="toys" data-name="Natural Rubber Chew & Treat Toy" data-price="799" data-image="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Organic Grain-Free Salmon Kibble -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="dog" data-title="Organic Grain-Free Salmon Kibble" data-price="2199">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=600&q=80" alt="Organic Grain-Free Salmon Kibble">
+                  <div class="product-badges"><span class="badge-sale">Save ₹400</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="salmon-kibble" data-name="Organic Grain-Free Salmon Kibble"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="salmon-kibble" data-title="Organic Grain-Free Salmon Kibble" data-price="2199" data-category="Dog Food & Treats" data-image="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Dog Food &amp; Treats</span>
+                  <h3 class="product-title"><a href="product-details.html?id=salmon-kibble">Organic Grain-Free Salmon Kibble</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(49)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹2,199</span><span class="old-price">₹2,599</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="salmon-kibble" data-name="Organic Grain-Free Salmon Kibble" data-price="2199" data-image="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Interactive Laser Feather Teaser -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="toys" data-title="Interactive Laser Feather Teaser" data-price="599">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80" alt="Interactive Laser Feather Teaser">
+                  <div class="product-badges"><span class="badge-sale">-25%</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="laser-teaser" data-name="Interactive Laser Feather Teaser"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="laser-teaser" data-title="Interactive Laser Feather Teaser" data-price="599" data-category="Chew Toys & Games" data-image="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Chew Toys &amp; Games</span>
+                  <h3 class="product-title"><a href="product-details.html?id=laser-teaser">Interactive Laser Feather Teaser</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="rating-count">(38)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹599</span><span class="old-price">₹799</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="laser-teaser" data-name="Interactive Laser Feather Teaser" data-price="599" data-image="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Holistic Puppy Growth & Brain Formula -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="dog" data-title="Holistic Puppy Growth & Brain Formula" data-price="1699">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=600&q=80" alt="Holistic Puppy Growth & Brain Formula">
+                  <div class="product-badges"><span class="badge-popular">For Puppies</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="puppy-growth-food" data-name="Holistic Puppy Growth & Brain Formula"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="puppy-growth-food" data-title="Holistic Puppy Growth & Brain Formula" data-price="1699" data-category="Dog Food & Treats" data-image="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Dog Food &amp; Treats</span>
+                  <h3 class="product-title"><a href="product-details.html?id=puppy-growth-food">Holistic Puppy Growth &amp; Brain Formula</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(53)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹1,699</span><span class="old-price">₹1,999</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="puppy-growth-food" data-name="Holistic Puppy Growth & Brain Formula" data-price="1699" data-image="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. Freeze-Dried Grass-Fed Beef Liver Treats -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="dog" data-title="Freeze-Dried Grass-Fed Beef Liver Treats" data-price="649">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80" alt="Freeze-Dried Grass-Fed Beef Liver Treats">
+                  <div class="product-badges"><span class="badge-popular">Top Treat</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="natural-beef-treats" data-name="Freeze-Dried Grass-Fed Beef Liver Treats"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="natural-beef-treats" data-title="Freeze-Dried Grass-Fed Beef Liver Treats" data-price="649" data-category="Dog Food & Treats" data-image="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Dog Food &amp; Treats</span>
+                  <h3 class="product-title"><a href="product-details.html?id=natural-beef-treats">Freeze-Dried Beef Liver Treats</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(76)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹649</span><span class="old-price">₹799</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="natural-beef-treats" data-name="Freeze-Dried Grass-Fed Beef Liver Treats" data-price="649" data-image="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 9. Self-Cleaning Feline Slicker Brush -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="cat" data-title="Self-Cleaning Feline Slicker Brush" data-price="499">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&q=80" alt="Self-Cleaning Feline Slicker Brush">
+                  <div class="product-badges"><span class="badge-sale">-28%</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="cat-grooming-brush" data-name="Self-Cleaning Feline Slicker Brush"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="cat-grooming-brush" data-title="Self-Cleaning Feline Slicker Brush" data-price="499" data-category="Cat Care & Trees" data-image="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Cat Care &amp; Trees</span>
+                  <h3 class="product-title"><a href="product-details.html?id=cat-grooming-brush">Self-Cleaning Slicker Brush</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(64)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹499</span><span class="old-price">₹699</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="cat-grooming-brush" data-name="Self-Cleaning Feline Slicker Brush" data-price="499" data-image="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10. Ultra-Absorbent Clumping Tofu Cat Litter -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="cat" data-title="Ultra-Absorbent Clumping Tofu Cat Litter" data-price="899">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=600&q=80" alt="Ultra-Absorbent Clumping Tofu Cat Litter">
+                  <div class="product-badges"><span class="badge-popular">Eco Choice</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="natural-tofu-litter" data-name="Ultra-Absorbent Clumping Tofu Cat Litter"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="natural-tofu-litter" data-title="Ultra-Absorbent Clumping Tofu Cat Litter" data-price="899" data-category="Cat Care & Trees" data-image="https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Cat Care &amp; Trees</span>
+                  <h3 class="product-title"><a href="product-details.html?id=natural-tofu-litter">Clumping Tofu Cat Litter (6L)</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(88)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹899</span><span class="old-price">₹1,099</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="natural-tofu-litter" data-name="Ultra-Absorbent Clumping Tofu Cat Litter" data-price="899" data-image="https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 11. Organic Cotton Dental Floss & Tug Rope -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="toys" data-title="Organic Cotton Dental Floss & Tug Rope" data-price="349">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=600&q=80" alt="Organic Cotton Dental Floss & Tug Rope">
+                  <div class="product-badges"><span class="badge-sale">-30%</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="dental-rope-toy" data-name="Organic Cotton Dental Floss & Tug Rope"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="dental-rope-toy" data-title="Organic Cotton Dental Floss & Tug Rope" data-price="349" data-category="Chew Toys & Games" data-image="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Chew Toys &amp; Games</span>
+                  <h3 class="product-title"><a href="product-details.html?id=dental-rope-toy">Cotton Dental Floss Tug Rope</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="rating-count">(41)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹349</span><span class="old-price">₹499</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="dental-rope-toy" data-name="Organic Cotton Dental Floss & Tug Rope" data-price="349" data-image="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 12. Plush Self-Warming Velvet Donut Pet Cave -->
+            <div class="col-sm-6 col-lg-4 shop-product-item" data-category="bed" data-title="Plush Self-Warming Velvet Donut Pet Cave" data-price="1299">
+              <div class="product-card">
+                <div class="product-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Plush Self-Warming Velvet Donut Pet Cave">
+                  <div class="product-badges"><span class="badge-sale">Save ₹300</span></div>
+                  <div class="product-actions">
+                    <button type="button" class="product-action-btn" data-wishlist-toggle data-id="cozy-cat-cave" data-name="Plush Self-Warming Velvet Donut Pet Cave"><i class="bi bi-heart"></i></button>
+                    <button type="button" class="product-action-btn" data-quick-view data-id="cozy-cat-cave" data-title="Plush Self-Warming Velvet Donut Pet Cave" data-price="1299" data-category="Beds & Furniture" data-image="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category">Beds &amp; Furniture</span>
+                  <h3 class="product-title"><a href="product-details.html?id=cozy-cat-cave">Velvet Donut Pet Cave</a></h3>
+                  <div class="product-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span class="rating-count">(72)</span></div>
+                  <div class="product-price-box">
+                    <div class="product-price"><span class="current-price">₹1,299</span><span class="old-price">₹1,599</span></div>
+                    <button type="button" class="btn-add-cart" data-add-to-cart data-id="cozy-cat-cave" data-name="Plush Self-Warming Velvet Donut Pet Cave" data-price="1299" data-image="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80"><i class="bi bi-plus-lg"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <nav class="mt-5" aria-label="Shop pagination">
+            <ul class="pagination justify-content-center">
+              <li class="page-item disabled"><a class="page-link" href="#"><i class="bi bi-chevron-left"></i></a></li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#"><i class="bi bi-chevron-right"></i></a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6 text-center">
+              <img src="" id="qv-image" alt="Product" class="img-fluid rounded-4 shadow-sm" style="height: 320px; width: 100%; object-fit: cover; object-position: center;">
+            </div>
+            <div class="col-md-6">
+              <span class="badge bg-primary-light text-primary mb-2" id="qv-category">Dog Food</span>
+              <h3 class="fw-bold mb-2" id="qv-title">Product Title</h3>
+              <div class="h3 fw-bold text-primary mb-3" id="qv-price">₹1,499</div>
+              <p class="text-muted small mb-4" id="qv-desc">Premium vet-certified nutrition designed for active pet wellness.</p>
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <label class="fw-bold small text-muted">Quantity:</label>
+                <div class="quantity-control-group">
+                  <button type="button" class="qty-btn" onclick="let q=document.getElementById('qv-qty'); if(q.value>1) q.value--;">-</button>
+                  <input type="text" id="qv-qty" class="qty-input" value="1" readonly>
+                  <button type="button" class="qty-btn" onclick="let q=document.getElementById('qv-qty'); q.value++;">+</button>
+                </div>
+              </div>
+              <div class="d-grid gap-2">
+                <button type="button" class="btn btn-primary" id="qv-add-cart"><i class="bi bi-bag-plus-fill me-1"></i> Add to Cart</button>
+                <a href="product-details.html" class="btn btn-outline-secondary">View Full Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       SITE FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter-box p-4 p-md-5 mb-5 position-relative overflow-hidden shadow-sm">
+        <div class="row align-items-center g-4 position-relative z-1">
+          <div class="col-lg-6">
+            <div class="d-flex align-items-center gap-3">
+              <div class="footer-newsletter-icon d-none d-sm-flex align-items-center justify-content-center bg-primary text-white rounded-circle flex-shrink-0" style="width: 56px; height: 56px; font-size: 1.5rem;">
+                <i class="bi bi-envelope-paper-heart-fill"></i>
+              </div>
+              <div>
+                <h3 class="fw-extrabold mb-1 text-heading">Subscribe to Our Newsletter</h3>
+                <p class="text-muted mb-0">Join over 25,000+ pet parents for weekly wellness tips, deals &amp; exclusive perks.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <form class="newsletter-form" novalidate>
+              <div class="input-group">
+                <span class="input-group-text bg-white border-0 text-muted ps-3"><i class="bi bi-envelope-fill text-primary"></i></span>
+                <input type="email" class="form-control border-0 py-3 ps-2" placeholder="Enter your email address..." required aria-label="Enter your email address">
+                <button class="btn btn-primary px-4 fw-bold" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Footer Columns -->
+      <div class="row g-4 mb-5">
+        <!-- Column 1 – Paw Haven -->
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-inline-block mb-3" href="index.html">
+            <img src="assets/images/logo/logo-white.svg" alt="Paw Haven" class="navbar-brand-logo" width="165" height="42" data-static-logo="true">
+          </a>
+          <p class="pe-lg-4 text-muted">Your trusted companion for premium veterinary care, luxury grooming, certified training, and nutritious organic pet supplies crafted with unconditional love.</p>
+          <div class="footer-social d-flex gap-2 mt-4">
+            <a href="https://www.facebook.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://x.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X" title="Twitter/X">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://www.youtube.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 – Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5 class="fw-bold text-white mb-3">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right fs-6"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right fs-6"></i> About Us</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right fs-6"></i> Services</a></li>
+            <li><a href="shop.html"><i class="bi bi-chevron-right fs-6"></i> Shop</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right fs-6"></i> Blog</a></li>
+            <li><a href="pricing.html"><i class="bi bi-chevron-right fs-6"></i> Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right fs-6"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 – Our Services -->
+        <div class="col-lg-3 col-md-6 col-6">
+          <h5 class="fw-bold text-white mb-3">Our Services</h5>
+          <ul class="footer-links">
+            <li><a href="service-details.html?service=grooming"><i class="bi bi-chevron-right fs-6"></i> Pet Grooming</a></li>
+            <li><a href="service-details.html?service=training"><i class="bi bi-chevron-right fs-6"></i> Pet Training</a></li>
+            <li><a href="service-details.html?service=veterinary"><i class="bi bi-chevron-right fs-6"></i> Veterinary Care</a></li>
+            <li><a href="service-details.html?service=boarding"><i class="bi bi-chevron-right fs-6"></i> Pet Boarding</a></li>
+            <li><a href="service-details.html?service=walking"><i class="bi bi-chevron-right fs-6"></i> Pet Walking</a></li>
+            <li><a href="service-details.html?service=bathing"><i class="bi bi-chevron-right fs-6"></i> Pet Bathing</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 – Contact Us -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+          <ul class="footer-links">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted">
+              <i class="bi bi-geo-alt-fill text-primary fs-5 mt-1"></i>
+              <span>742 Evergreen Terrace, Manhattan, New York, NY 10001</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-telephone-fill text-primary fs-5"></i>
+              <a href="tel:+18005550199">+1 (800) 555-0199</a>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-envelope-fill text-primary fs-5"></i>
+              <a href="mailto:support@pawhaven.com">support@pawhaven.com</a>
+            </li>
+            <li class="d-flex align-items-start gap-2 mt-3 pt-3 border-top border-secondary border-opacity-25">
+              <i class="bi bi-clock-fill text-primary fs-5 mt-1"></i>
+              <div>
+                <span class="d-block fw-semibold text-white">Opening Hours:</span>
+                <small class="text-muted d-block">Mon - Sat: 8:00 AM - 8:00 PM</small>
+                <small class="text-muted d-block">Sun: 9:00 AM - 6:00 PM</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>&copy; 2026 Paw Haven. All Rights Reserved.</div>
+        <div class="d-flex gap-3">
+          <a href="about.html" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="about.html" class="text-muted text-decoration-none">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Cart -->
+  <div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold"><i class="bi bi-bag-check-fill text-primary me-2"></i> Cart (<span class="cart-badge-count">2</span>)</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="offcanvas-cart-items" class="flex-grow-1 overflow-auto"></div>
+      <div id="offcanvas-cart-footer" class="border-top pt-3 mt-auto">
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal:</span>
+          <span class="fw-bold" id="offcanvas-cart-subtotal">₹4,398</span>
+        </div>
+        <a href="shop.html" class="btn btn-primary w-100">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="btn-back-to-top" id="backToTopBtn"><i class="bi bi-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

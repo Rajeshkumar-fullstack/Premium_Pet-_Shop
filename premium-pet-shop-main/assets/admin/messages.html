@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paw Haven Admin - Customer Inquiries & Message Inbox Management">
+  <title>Customer Messages - Paw Haven Admin</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../images/logo/favicon.svg">
+  <link rel="shortcut icon" href="../images/logo/favicon.svg" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../images/logo/favicon.svg">
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Theme Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/dark.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+</head>
+<body class="admin-body">
+
+  <div class="admin-wrapper">
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-header d-flex align-items-center justify-content-between">
+        <a class="navbar-brand d-flex align-items-center mb-0" href="dashboard.html">
+          <img src="../images/logo/logo-white.svg" alt="Paw Haven" class="navbar-brand-logo" width="145" height="38" data-static-logo="true">
+        </a>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-title">Main Analytics</li>
+        <li><a href="dashboard.html" class="sidebar-link"><i class="bi bi-speedometer2"></i> <span>Dashboard</span></a></li>
+
+        <li class="sidebar-menu-title">Store & E-Commerce</li>
+        <li><a href="products.html" class="sidebar-link"><i class="bi bi-box-seam"></i> <span>Products</span></a></li>
+        <li><a href="orders.html" class="sidebar-link"><i class="bi bi-cart-check"></i> <span>Orders</span></a></li>
+        <li><a href="users.html" class="sidebar-link"><i class="bi bi-people"></i> <span>Customers</span></a></li>
+
+        <li class="sidebar-menu-title">Clinical & Services</li>
+        <li><a href="appointments.html" class="sidebar-link"><i class="bi bi-calendar-event"></i> <span>Appointments</span></a></li>
+        <li><a href="reviews.html" class="sidebar-link"><i class="bi bi-star"></i> <span>Reviews</span></a></li>
+
+        <li class="sidebar-menu-title">Content & Support</li>
+        <li><a href="blog.html" class="sidebar-link"><i class="bi bi-journal-text"></i> <span>Blog Posts</span></a></li>
+        <li><a href="messages.html" class="sidebar-link active"><i class="bi bi-chat-dots"></i> <span>Messages</span> <span class="badge bg-danger rounded-pill ms-auto">3</span></a></li>
+
+        <li class="sidebar-menu-title">System</li>
+        <li><a href="settings.html" class="sidebar-link"><i class="bi bi-gear"></i> <span>Settings</span></a></li>
+        <li><a href="../index.html" class="sidebar-link text-warning"><i class="bi bi-box-arrow-up-right"></i> <span>Live Storefront</span></a></li>
+        <li><a href="../login.html" class="sidebar-link text-danger"><i class="bi bi-power"></i> <span>Sign Out</span></a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn btn-sm btn-icon-round" id="adminSidebarToggle"><i class="bi bi-list fs-5"></i></button>
+          <div class="input-group d-none d-md-flex" style="width: 260px;">
+            <span class="input-group-text bg-gray-100 border-end-0"><i class="bi bi-search text-muted"></i></span>
+            <input type="text" class="form-control form-control-sm border-start-0 ps-0" placeholder="Search inquiries..." data-table-search="messagesTable">
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="header-action-btn rtl-toggle-btn" title="Toggle RTL / LTR" aria-label="Toggle RTL / LTR"><span class="rtl-badge">RTL</span></button>
+          <button type="button" class="header-action-btn theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill"></i></button>
+          <div class="dropdown ms-2">
+            <a href="#" class="d-flex align-items-center gap-2 text-decoration-none" data-bs-toggle="dropdown">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Admin Avatar" class="rounded-circle" style="width: 36px; height: 36px; object-fit: cover;">
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg border">
+              <li><a class="dropdown-item" href="settings.html">Settings</a></li>
+              <li><a class="dropdown-item text-danger" href="../login.html">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="admin-content">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center mb-4 gap-3">
+          <div>
+            <h2 class="fw-bold mb-1">Customer Support Inbox</h2>
+            <p class="text-muted small mb-0">Messages submitted via the contact form and pet care inquiries.</p>
+          </div>
+          <button class="btn btn-outline-secondary btn-sm" onclick="alert('Marking all read...')"><i class="bi bi-check2-all me-1"></i> Mark All as Read</button>
+        </div>
+
+        <!-- Messages Card -->
+        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0" id="messagesTable">
+              <thead class="table-light">
+                <tr>
+                  <th>Sender</th>
+                  <th>Subject</th>
+                  <th>Message Preview</th>
+                  <th>Date & Time</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="table-active">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="bi bi-envelope-fill text-primary"></i>
+                      <div class="fw-bold text-dark">Jessica Alba</div>
+                    </div>
+                  </td>
+                  <td><span class="fw-bold text-dark">Allergic reaction question regarding cat salmon treats</span></td>
+                  <td class="text-muted small text-truncate" style="max-width: 250px;">Hello, my Persian cat experienced slight sneezing after eating the new batch...</td>
+                  <td>Today, 11:20 AM</td>
+                  <td><span class="badge bg-danger">Unread</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#viewMessageModal" title="View Message"><i class="bi bi-eye"></i></button>
+                    <button class="btn btn-sm btn-light text-danger" data-delete-row title="Delete"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+
+                <tr class="table-active">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="bi bi-envelope-fill text-primary"></i>
+                      <div class="fw-bold text-dark">Robert Chen</div>
+                    </div>
+                  </td>
+                  <td><span class="fw-bold text-dark">Custom grooming request for a nervous rescue dog</span></td>
+                  <td class="text-muted small text-truncate" style="max-width: 250px;">Can we schedule a private quiet-hour slot for our rescue beagle Rocky?</td>
+                  <td>Today, 09:45 AM</td>
+                  <td><span class="badge bg-danger">Unread</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#viewMessageModal"><i class="bi bi-eye"></i></button>
+                    <button class="btn btn-sm btn-light text-danger" data-delete-row><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="bi bi-envelope-open text-muted"></i>
+                      <div class="fw-semibold text-dark">Amanda Harris</div>
+                    </div>
+                  </td>
+                  <td>Bulk purchase discount for animal shelter</td>
+                  <td class="text-muted small text-truncate" style="max-width: 250px;">We are a local Brooklyn shelter looking to order 50 units of dry food...</td>
+                  <td>Yesterday</td>
+                  <td><span class="badge bg-success-light text-success">Replied</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-light" data-bs-toggle="modal" data-bs-target="#viewMessageModal"><i class="bi bi-eye"></i></button>
+                    <button class="btn btn-sm btn-light text-danger" data-delete-row><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- View Message Modal -->
+  <div class="modal fade" id="viewMessageModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Inquiry Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="d-flex justify-content-between align-items-start border-bottom pb-3 mb-3">
+            <div>
+              <h5 class="fw-bold mb-1">Jessica Alba (jessica@example.com)</h5>
+              <div class="text-primary fw-semibold">Subject: Allergic reaction question regarding cat salmon treats</div>
+            </div>
+            <small class="text-muted">Today, 11:20 AM</small>
+          </div>
+          <div class="p-3 bg-gray-100 rounded-3 mb-4 text-dark">
+            Hello Paw Haven team,<br><br>
+            My Persian cat experienced slight sneezing and mild skin itchiness after eating the new organic salmon treat batch. Should we pause this formula and bring her in for an allergy swab with Dr. Watson? Looking forward to your advice!
+          </div>
+          <!-- Reply Form -->
+          <h6 class="fw-bold mb-2">Send Direct Reply</h6>
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Type your response to the customer..." required></textarea>
+            </div>
+            <div class="d-flex justify-content-end gap-2">
+              <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-primary"><i class="bi bi-send-fill me-1"></i> Send Reply</button>
+            </div>
+            <div class="form-alert d-none mt-2"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/rtl.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

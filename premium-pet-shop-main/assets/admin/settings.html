@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paw Haven Admin - Store Configuration, Appearance, and Security Settings">
+  <title>Admin Settings - Paw Haven</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../images/logo/favicon.svg">
+  <link rel="shortcut icon" href="../images/logo/favicon.svg" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../images/logo/favicon.svg">
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Theme Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/dark.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+</head>
+<body class="admin-body">
+
+  <div class="admin-wrapper">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-header d-flex align-items-center justify-content-between">
+        <a class="navbar-brand d-flex align-items-center mb-0" href="dashboard.html">
+          <img src="../images/logo/logo-white.svg" alt="Paw Haven" class="navbar-brand-logo" width="145" height="38" data-static-logo="true">
+        </a>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-title">Main Analytics</li>
+        <li><a href="dashboard.html" class="sidebar-link"><i class="bi bi-speedometer2"></i> <span>Dashboard</span></a></li>
+
+        <li class="sidebar-menu-title">Store & E-Commerce</li>
+        <li><a href="products.html" class="sidebar-link"><i class="bi bi-box-seam"></i> <span>Products</span></a></li>
+        <li><a href="orders.html" class="sidebar-link"><i class="bi bi-cart-check"></i> <span>Orders</span></a></li>
+        <li><a href="users.html" class="sidebar-link"><i class="bi bi-people"></i> <span>Customers</span></a></li>
+
+        <li class="sidebar-menu-title">Clinical & Services</li>
+        <li><a href="appointments.html" class="sidebar-link"><i class="bi bi-calendar-event"></i> <span>Appointments</span></a></li>
+        <li><a href="reviews.html" class="sidebar-link"><i class="bi bi-star"></i> <span>Reviews</span></a></li>
+
+        <li class="sidebar-menu-title">Content & Support</li>
+        <li><a href="blog.html" class="sidebar-link"><i class="bi bi-journal-text"></i> <span>Blog Posts</span></a></li>
+        <li><a href="messages.html" class="sidebar-link"><i class="bi bi-chat-dots"></i> <span>Messages</span></a></li>
+
+        <li class="sidebar-menu-title">System</li>
+        <li><a href="settings.html" class="sidebar-link active"><i class="bi bi-gear"></i> <span>Settings</span></a></li>
+        <li><a href="../index.html" class="sidebar-link text-warning"><i class="bi bi-box-arrow-up-right"></i> <span>Live Storefront</span></a></li>
+        <li><a href="../login.html" class="sidebar-link text-danger"><i class="bi bi-power"></i> <span>Sign Out</span></a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn btn-sm btn-icon-round" id="adminSidebarToggle"><i class="bi bi-list fs-5"></i></button>
+          <div class="input-group d-none d-md-flex" style="width: 260px;">
+            <span class="input-group-text bg-gray-100 border-end-0"><i class="bi bi-search text-muted"></i></span>
+            <input type="text" class="form-control form-control-sm border-start-0 ps-0" placeholder="Search settings...">
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="header-action-btn rtl-toggle-btn" title="Toggle RTL / LTR" aria-label="Toggle RTL / LTR"><span class="rtl-badge">RTL</span></button>
+          <button type="button" class="header-action-btn theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill"></i></button>
+          <div class="dropdown ms-2">
+            <a href="#" class="d-flex align-items-center gap-2 text-decoration-none" data-bs-toggle="dropdown">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Admin Avatar" class="rounded-circle" style="width: 36px; height: 36px; object-fit: cover;">
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg border">
+              <li><a class="dropdown-item" href="settings.html">Settings</a></li>
+              <li><a class="dropdown-item text-danger" href="../login.html">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="admin-content">
+        <div class="mb-4">
+          <h2 class="fw-bold mb-1">System & Store Settings</h2>
+          <p class="text-muted small mb-0">Manage global store parameters, notification webhooks, appearance presets, and administrator credentials.</p>
+        </div>
+
+        <!-- Settings Tabs -->
+        <div class="card border-0 shadow-sm rounded-4 bg-white overflow-hidden">
+          <div class="card-header bg-white border-bottom p-0">
+            <ul class="nav nav-tabs nav-fill border-0" id="settingsTabs" role="tablist">
+              <li class="nav-item">
+                <button class="nav-link active fw-bold py-3" id="general-tab" data-bs-toggle="tab" data-bs-target="#general-pane" type="button"><i class="bi bi-shop me-2"></i> General Info</button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link fw-bold py-3" id="appearance-tab" data-bs-toggle="tab" data-bs-target="#appearance-pane" type="button"><i class="bi bi-palette me-2"></i> Appearance & RTL</button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link fw-bold py-3" id="notifications-tab" data-bs-toggle="tab" data-bs-target="#notifications-pane" type="button"><i class="bi bi-bell me-2"></i> Notifications</button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link fw-bold py-3" id="security-tab" data-bs-toggle="tab" data-bs-target="#security-pane" type="button"><i class="bi bi-shield-lock me-2"></i> Account Security</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card-body p-4 p-md-5">
+            <div class="tab-content" id="settingsTabsContent">
+              <!-- General Settings -->
+              <div class="tab-pane fade show active" id="general-pane" role="tabpanel">
+                <h5 class="fw-bold mb-4">Store Identity & Contact Details</h5>
+                <form class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label">Website Name</label>
+                      <input type="text" class="form-control" value="Paw Haven - Premium Pet Shop & Services" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Official Contact Email</label>
+                      <input type="email" class="form-control" value="support@pawhaven.com" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Hospital Phone Number</label>
+                      <input type="tel" class="form-control" value="+1 (800) 555-0199" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Store Currency</label>
+                      <select class="form-select">
+                        <option value="INR" selected>INR (₹) - Indian Rupee</option>
+                        <option value="USD">USD ($) - US Dollar</option>
+                        <option value="EUR">EUR (€) - Euro</option>
+                        <option value="AED">AED (د.إ) - UAE Dirham</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Physical Address</label>
+                      <input type="text" class="form-control" value="742 Evergreen Terrace, Manhattan, New York, NY 10001" required>
+                    </div>
+                    <div class="col-12 mt-4">
+                      <button type="submit" class="btn btn-primary"><i class="bi bi-check-lg me-1"></i> Save General Settings</button>
+                    </div>
+                  </div>
+                  <div class="form-alert d-none mt-3"></div>
+                </form>
+              </div>
+
+              <!-- Appearance Settings -->
+              <div class="tab-pane fade" id="appearance-pane" role="tabpanel">
+                <h5 class="fw-bold mb-4">UI Theme & Layout Preferences</h5>
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <div class="card p-3 border rounded-3 text-center">
+                      <h6 class="fw-bold">Dark / Light Mode</h6>
+                      <p class="text-muted small">Switch between crisp light mode and high-contrast dark theme.</p>
+                      <button type="button" class="btn btn-primary theme-toggle-btn mx-auto">
+                        <i class="bi bi-moon-stars-fill text-warning me-1"></i> Toggle Dark Theme
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="card p-3 border rounded-3 text-center">
+                      <h6 class="fw-bold">RTL (Right-to-Left) Direction</h6>
+                      <p class="text-muted small">Switch layout direction for Arabic, Hebrew, and Persian languages.</p>
+                      <button type="button" class="btn btn-secondary rtl-toggle-btn mx-auto">
+                        <i class="bi bi-text-right me-1"></i> Toggle RTL Mode
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Notifications Settings -->
+              <div class="tab-pane fade" id="notifications-pane" role="tabpanel">
+                <h5 class="fw-bold mb-4">Automated Alerts & Webhooks</h5>
+                <form class="needs-validation" novalidate>
+                  <div class="form-check form-switch mb-3">
+                    <input class="form-check-input" type="checkbox" id="orderEmailNotif" checked>
+                    <label class="form-check-label fw-semibold" for="orderEmailNotif">Email notification on new customer orders</label>
+                  </div>
+                  <div class="form-check form-switch mb-3">
+                    <input class="form-check-input" type="checkbox" id="apptSmsNotif" checked>
+                    <label class="form-check-label fw-semibold" for="apptSmsNotif">SMS alerts on veterinary appointment bookings</label>
+                  </div>
+                  <div class="form-check form-switch mb-3">
+                    <input class="form-check-input" type="checkbox" id="lowStockAlert" checked>
+                    <label class="form-check-label fw-semibold" for="lowStockAlert">Low stock alert when inventory falls under 5 units</label>
+                  </div>
+                  <button type="submit" class="btn btn-primary mt-3">Save Notification Rules</button>
+                  <div class="form-alert d-none mt-2"></div>
+                </form>
+              </div>
+
+              <!-- Security Settings -->
+              <div class="tab-pane fade" id="security-pane" role="tabpanel">
+                <h5 class="fw-bold mb-4">Administrator Credentials & Password</h5>
+                <form class="needs-validation" novalidate>
+                  <div class="row g-3" style="max-width: 500px;">
+                    <div class="col-12">
+                      <label class="form-label">Current Password</label>
+                      <input type="password" class="form-control" placeholder="••••••••" required>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">New Password</label>
+                      <input type="password" class="form-control" placeholder="••••••••" required>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Confirm New Password</label>
+                      <input type="password" class="form-control" placeholder="••••••••" required>
+                    </div>
+                    <div class="col-12 mt-3">
+                      <button type="submit" class="btn btn-danger">Update Admin Password</button>
+                    </div>
+                  </div>
+                  <div class="form-alert d-none mt-3"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/rtl.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

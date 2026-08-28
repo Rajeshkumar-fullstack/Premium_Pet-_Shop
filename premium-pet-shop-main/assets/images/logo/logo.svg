@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" fill="none">
+  <defs>
+    <linearGradient id="pawGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B35" />
+      <stop offset="100%" stop-color="#FF8C5A" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#FF6B35" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <style>
+    .brand-text-dark { fill: #0F172A; font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 25px; letter-spacing: -0.5px; }
+    .brand-text-accent { fill: #FF6B35; font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 25px; letter-spacing: -0.5px; }
+    .brand-tagline { fill: #64748B; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 8.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+  </style>
+
+  <!-- Logo Mark Container -->
+  <g transform="translate(2, 2)">
+    <rect width="44" height="44" rx="12" fill="url(#pawGradient)" filter="url(#shadow)"/>
+    
+    <!-- Stylized Paw Print -->
+    <!-- Main Pad -->
+    <path d="M22 34C17.5 34 14.5 30.5 16 26.5C17.2 23.3 20 22 22 22C24 22 26.8 23.3 28 26.5C29.5 30.5 26.5 34 22 34Z" fill="#FFFFFF"/>
+    <!-- Left Toe -->
+    <ellipse cx="14" cy="20" rx="3.2" ry="4.5" transform="rotate(-20 14 20)" fill="#FFFFFF"/>
+    <!-- Center-Left Toe -->
+    <ellipse cx="19.2" cy="15" rx="3.2" ry="4.8" transform="rotate(-6 19.2 15)" fill="#FFFFFF"/>
+    <!-- Center-Right Toe -->
+    <ellipse cx="24.8" cy="15" rx="3.2" ry="4.8" transform="rotate(6 24.8 15)" fill="#FFFFFF"/>
+    <!-- Right Toe -->
+    <ellipse cx="30" cy="20" rx="3.2" ry="4.5" transform="rotate(20 30 20)" fill="#FFFFFF"/>
+    <!-- Tiny Sparkle Accent -->
+    <path d="M37 9L38.2 11.8L41 13L38.2 14.2L37 17L35.8 14.2L33 13L35.8 11.8L37 9Z" fill="#FFE3D6"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="56" y="30" class="brand-text-dark">Paw<tspan class="brand-text-accent"> Haven</tspan></text>
+  <text x="57" y="41" class="brand-tagline">PET SHOP &amp; CARE</text>
+</svg>

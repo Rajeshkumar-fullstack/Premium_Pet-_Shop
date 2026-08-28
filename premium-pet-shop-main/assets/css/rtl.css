@@ -1,0 +1,130 @@
+/* ==========================================================================
+   PAW HAVEN - RTL (RIGHT-TO-LEFT) STYLESHEET
+   File: assets/css/rtl.css
+   ========================================================================== */
+
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .navbar-brand {
+  margin-right: 0;
+  margin-left: 1.5rem;
+}
+
+[dir="rtl"] .navbar-nav {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+[dir="rtl"] .dropdown-menu {
+  text-align: right;
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .dropdown-item:hover,
+[dir="rtl"] .dropdown-item.active {
+  transform: translateX(-3px);
+}
+
+[dir="rtl"] .product-badges {
+  left: auto;
+  right: 12px;
+}
+
+[dir="rtl"] .product-actions {
+  right: auto;
+  left: -50px;
+}
+
+[dir="rtl"] .product-card:hover .product-actions {
+  left: 12px;
+  right: auto;
+}
+
+[dir="rtl"] .service-icon-floating,
+[dir="rtl"] .service-icon {
+  right: auto;
+  left: 16px;
+}
+
+[dir="rtl"] .hero-float-1 {
+  left: auto;
+  right: -20px;
+}
+
+[dir="rtl"] .hero-float-2 {
+  right: auto;
+  left: -15px;
+}
+
+[dir="rtl"] .blog-badge {
+  left: auto;
+  right: 14px;
+}
+
+[dir="rtl"] .footer-links a:hover {
+  transform: translateX(-4px);
+}
+
+[dir="rtl"] .footer-newsletter-box .input-group > :not(:first-child) {
+  margin-right: -1px;
+  margin-left: 0;
+}
+
+[dir="rtl"] .header-action-badge {
+  right: auto;
+  left: -4px;
+}
+
+[dir="rtl"] .btn-back-to-top {
+  right: auto;
+  left: 30px;
+}
+
+[dir="rtl"] .toast-container {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Icon rotations */
+[dir="rtl"] .bi-arrow-right::before {
+  content: "\f12f"; /* bi-arrow-left */
+}
+
+[dir="rtl"] .bi-chevron-right::before {
+  content: "\f284"; /* bi-chevron-left */
+}
+
+[dir="rtl"] .bi-arrow-left::before {
+  content: "\f138"; /* bi-arrow-right */
+}
+
+[dir="rtl"] .bi-chevron-left::before {
+  content: "\f285"; /* bi-chevron-right */
+}
+
+/* RTL Admin Dashboard */
+[dir="rtl"] .admin-sidebar {
+  transition: margin-right 0.3s ease;
+}
+
+[dir="rtl"] .admin-sidebar.collapsed {
+  margin-left: 0;
+  margin-right: -260px;
+}
+
+@media (max-width: 991.98px) {
+  [dir="rtl"] .admin-sidebar {
+    left: auto;
+    right: 0;
+    margin-left: 0;
+    margin-right: -260px;
+  }
+
+  [dir="rtl"] .admin-sidebar.show {
+    margin-right: 0;
+  }
+}

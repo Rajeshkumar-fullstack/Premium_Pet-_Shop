@@ -1,0 +1,684 @@
+/* ==========================================================================
+   PAW HAVEN - COMPREHENSIVE DARK THEME STYLESHEET
+   File: assets/css/dark.css
+   ========================================================================== */
+
+[data-bs-theme="dark"] {
+  /* Design Tokens for Dark Theme */
+  --body-bg: #0B0F19;
+  --body-color: #94A3B8;
+  --heading-color: #F8FAFC;
+  --card-bg: #151E2E;
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  --gray-100: #1E293B;
+  --gray-200: #334155;
+  --gray-300: #475569;
+  --gray-400: #94A3B8;
+  --gray-500: #CBD5E1;
+  --gray-600: #E2E8F0;
+  --gray-700: #F1F5F9;
+  --gray-800: #F8FAFC;
+  --gray-900: #FFFFFF;
+
+  --primary-light: rgba(255, 107, 53, 0.15);
+  --secondary-light: rgba(42, 157, 143, 0.15);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px -2px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 14px 28px -4px rgba(0, 0, 0, 0.55);
+  --shadow-xl: 0 24px 48px -8px rgba(0, 0, 0, 0.65);
+}
+
+/* --------------------------------------------------------------------------
+   1. Base & Global Typography in Dark Mode
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] body {
+  background-color: var(--body-bg);
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5,
+[data-bs-theme="dark"] h6,
+[data-bs-theme="dark"] .h1,
+[data-bs-theme="dark"] .h2,
+[data-bs-theme="dark"] .h3,
+[data-bs-theme="dark"] .h4,
+[data-bs-theme="dark"] .h5,
+[data-bs-theme="dark"] .h6,
+[data-bs-theme="dark"] .text-heading {
+  color: var(--heading-color) !important;
+}
+
+[data-bs-theme="dark"] p {
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .text-muted {
+  color: #94A3B8 !important;
+}
+
+[data-bs-theme="dark"] .text-dark,
+[data-bs-theme="dark"] .text-black,
+[data-bs-theme="dark"] a.text-dark {
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] a.text-dark:hover {
+  color: var(--primary) !important;
+}
+
+[data-bs-theme="dark"] .text-body {
+  color: #CBD5E1 !important;
+}
+
+[data-bs-theme="dark"] strong,
+[data-bs-theme="dark"] b {
+  color: #F8FAFC;
+}
+
+[data-bs-theme="dark"] .lead {
+  color: #CBD5E1 !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. Backgrounds & Containers Inversion (Crucial: Prevents White-on-White)
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .bg-white {
+  background-color: var(--card-bg) !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color: #1E293B !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .bg-gray-100 {
+  background-color: #111827 !important;
+}
+
+[data-bs-theme="dark"] .bg-gray-200 {
+  background-color: #1E293B !important;
+}
+
+[data-bs-theme="dark"] .bg-gray-900 {
+  background-color: #080C14 !important;
+}
+
+[data-bs-theme="dark"] .border,
+[data-bs-theme="dark"] .border-top,
+[data-bs-theme="dark"] .border-bottom,
+[data-bs-theme="dark"] .border-start,
+[data-bs-theme="dark"] .border-end,
+[data-bs-theme="dark"] hr {
+  border-color: var(--border-color) !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. Header & Navigation
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .site-header,
+[data-bs-theme="dark"] header.bg-white {
+  background-color: rgba(11, 15, 25, 0.96) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand {
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] .navbar-nav .nav-link {
+  color: #CBD5E1;
+}
+
+[data-bs-theme="dark"] .navbar-nav .nav-link:hover,
+[data-bs-theme="dark"] .navbar-nav .nav-link.active {
+  color: var(--primary) !important;
+}
+
+[data-bs-theme="dark"] .header-action-btn {
+  background-color: #1E293B;
+  color: #CBD5E1;
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .header-action-btn:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+[data-bs-theme="dark"] .header-action-badge {
+  border-color: #151E2E;
+}
+
+[data-bs-theme="dark"] .dropdown-menu {
+  background-color: #151E2E;
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-xl);
+}
+
+[data-bs-theme="dark"] .dropdown-item {
+  color: #CBD5E1;
+}
+
+[data-bs-theme="dark"] .dropdown-item:hover,
+[data-bs-theme="dark"] .dropdown-item:focus {
+  background-color: rgba(255, 107, 53, 0.15);
+  color: var(--primary);
+}
+
+[data-bs-theme="dark"] .dropdown-divider {
+  border-color: var(--border-color);
+}
+
+/* --------------------------------------------------------------------------
+   4. Tables (Comparison Table, Product Specs, Admin Tables)
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .table-responsive.bg-white,
+[data-bs-theme="dark"] .table-responsive {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .table {
+  --bs-table-color: #CBD5E1;
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--border-color);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.04);
+  --bs-table-hover-color: #FFFFFF;
+  color: #CBD5E1 !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .table-light,
+[data-bs-theme="dark"] thead.table-light,
+[data-bs-theme="dark"] thead.table-light th,
+[data-bs-theme="dark"] thead.table-light td {
+  --bs-table-bg: #1E293B !important;
+  --bs-table-color: #F8FAFC !important;
+  background-color: #1E293B !important;
+  color: #F8FAFC !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .table th {
+  color: #F8FAFC !important;
+  font-weight: 700;
+  border-bottom: 2px solid var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .table td {
+  color: #CBD5E1 !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .table td .fw-bold {
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] .table > :not(caption) > * > * {
+  border-bottom-color: var(--border-color) !important;
+  background-color: transparent;
+}
+
+[data-bs-theme="dark"] .table-hover > tbody > tr:hover > * {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  color: #CBD5E1 !important;
+}
+
+[data-bs-theme="dark"] .table-bordered,
+[data-bs-theme="dark"] .table-bordered th,
+[data-bs-theme="dark"] .table-bordered td {
+  border-color: var(--border-color) !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. Cards & Content Boxes
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .card {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .card-header,
+[data-bs-theme="dark"] .card-body,
+[data-bs-theme="dark"] .card-footer {
+  background-color: transparent !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .card-title,
+[data-bs-theme="dark"] .service-card-title,
+[data-bs-theme="dark"] .service-card-title a {
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] .service-card-desc,
+[data-bs-theme="dark"] .product-category,
+[data-bs-theme="dark"] .blog-card-desc {
+  color: #94A3B8;
+}
+
+[data-bs-theme="dark"] .category-card,
+[data-bs-theme="dark"] .product-card,
+[data-bs-theme="dark"] .service-card,
+[data-bs-theme="dark"] .feature-box,
+[data-bs-theme="dark"] .testimonial-card,
+[data-bs-theme="dark"] .blog-card,
+[data-bs-theme="dark"] .pricing-card {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .product-thumb-wrap {
+  background-color: #0F172A;
+}
+
+[data-bs-theme="dark"] .product-title a,
+[data-bs-theme="dark"] .blog-card-title a {
+  color: #F8FAFC;
+}
+
+[data-bs-theme="dark"] .product-title a:hover,
+[data-bs-theme="dark"] .blog-card-title a:hover {
+  color: var(--primary);
+}
+
+[data-bs-theme="dark"] .product-action-btn {
+  background-color: #1E293B;
+  color: #F1F5F9;
+  border: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .product-action-btn:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+[data-bs-theme="dark"] .product-price .current-price,
+[data-bs-theme="dark"] .service-price-tag,
+[data-bs-theme="dark"] .pricing-price {
+  color: #F8FAFC;
+}
+
+[data-bs-theme="dark"] .product-price .old-price,
+[data-bs-theme="dark"] .pricing-price span {
+  color: #64748B;
+}
+
+[data-bs-theme="dark"] .pricing-features li {
+  color: #CBD5E1;
+}
+
+[data-bs-theme="dark"] .pricing-header {
+  border-color: var(--border-color);
+}
+
+/* --------------------------------------------------------------------------
+   6. Hero & Banners
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .hero-shop {
+  background: linear-gradient(135deg, #0F172A 0%, #0B0F19 100%);
+}
+
+[data-bs-theme="dark"] .hero-float-card {
+  background: rgba(21, 30, 46, 0.95);
+  border-color: var(--border-color);
+  color: #F8FAFC;
+}
+
+[data-bs-theme="dark"] .promo-banner {
+  background: linear-gradient(135deg, #FF6B35 0%, #F75519 100%) !important;
+  color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .promo-banner .badge,
+[data-bs-theme="dark"] .promo-banner .badge.bg-white {
+  background-color: #FFFFFF !important;
+  color: #FF6B35 !important;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+[data-bs-theme="dark"] .promo-banner h2,
+[data-bs-theme="dark"] .promo-banner h3 {
+  color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .promo-banner p,
+[data-bs-theme="dark"] .promo-banner .lead,
+[data-bs-theme="dark"] .promo-banner strong {
+  color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .promo-banner .btn-white {
+  background-color: #FFFFFF !important;
+  color: #1E293B !important;
+  border-color: #FFFFFF !important;
+}
+
+[data-bs-theme="dark"] .promo-banner .btn-white:hover {
+  background-color: #0F172A !important;
+  color: #FFFFFF !important;
+  border-color: #0F172A !important;
+}
+
+[data-bs-theme="dark"] .promo-banner .btn-white i {
+  color: var(--primary) !important;
+}
+
+/* --------------------------------------------------------------------------
+   7. Form Controls, Inputs & Selects
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+  background-color: #151E2E !important;
+  border-color: var(--border-color) !important;
+  color: #F1F5F9 !important;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+  background-color: #1A2436 !important;
+  border-color: var(--primary) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.2) !important;
+}
+
+[data-bs-theme="dark"] .form-label {
+  color: #CBD5E1;
+}
+
+[data-bs-theme="dark"] .form-control::placeholder {
+  color: #64748B;
+}
+
+[data-bs-theme="dark"] .input-group-text,
+[data-bs-theme="dark"] .input-group-text.bg-white {
+  background-color: #1E293B !important;
+  border-color: var(--border-color) !important;
+  color: #CBD5E1 !important;
+}
+
+[data-bs-theme="dark"] .quantity-control-group {
+  background-color: #151E2E !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .qty-btn,
+[data-bs-theme="dark"] .qty-input {
+  color: #F1F5F9 !important;
+  background: transparent;
+}
+
+[data-bs-theme="dark"] .form-check-input {
+  background-color: #151E2E;
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .form-check-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+[data-bs-theme="dark"] .form-check-label {
+  color: #CBD5E1;
+}
+
+/* --------------------------------------------------------------------------
+   8. Tabs, Accordions, Modals, Offcanvas & Pagination
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .tab-content {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .nav-tabs {
+  border-bottom-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .nav-tabs .nav-link {
+  color: #94A3B8;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+[data-bs-theme="dark"] .nav-tabs .nav-link:hover {
+  color: #F8FAFC;
+  border-color: transparent;
+}
+
+[data-bs-theme="dark"] .nav-tabs .nav-link.active {
+  background-color: var(--card-bg) !important;
+  color: var(--primary) !important;
+  border-color: var(--border-color) var(--border-color) var(--card-bg) !important;
+}
+
+[data-bs-theme="dark"] .accordion-item {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .accordion-button {
+  background-color: var(--card-bg) !important;
+  color: var(--heading-color) !important;
+}
+
+[data-bs-theme="dark"] .accordion-button:not(.collapsed) {
+  background-color: rgba(255, 107, 53, 0.12) !important;
+  color: var(--primary) !important;
+}
+
+[data-bs-theme="dark"] .accordion-button::after {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-bs-theme="dark"] .accordion-body {
+  background-color: var(--card-bg) !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .modal-content {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--body-color) !important;
+}
+
+[data-bs-theme="dark"] .modal-header,
+[data-bs-theme="dark"] .modal-footer {
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] #appointmentConfirmationModal .bg-gray-100 {
+  background-color: #151E2E !important;
+}
+
+[data-bs-theme="dark"] #appointmentConfirmationModal .text-dark {
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] #appointmentConfirmationModal .border {
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .hero-appointment-card {
+  background-color: var(--card-bg) !important;
+  color: var(--body-color) !important;
+}
+
+[data-bs-theme="dark"] .offcanvas {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--body-color);
+}
+
+[data-bs-theme="dark"] .offcanvas-header,
+[data-bs-theme="dark"] .offcanvas-footer,
+[data-bs-theme="dark"] .cart-item-row {
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-bs-theme="dark"] .pagination .page-link {
+  background-color: #1E293B;
+  border-color: var(--border-color);
+  color: #CBD5E1;
+}
+
+[data-bs-theme="dark"] .pagination .page-item.active .page-link {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
+}
+
+[data-bs-theme="dark"] .pagination .page-item.disabled .page-link {
+  background-color: #151E2E;
+  border-color: var(--border-color);
+  color: #475569;
+}
+
+[data-bs-theme="dark"] .breadcrumb-item,
+[data-bs-theme="dark"] .breadcrumb-item a {
+  color: #94A3B8;
+}
+
+[data-bs-theme="dark"] .breadcrumb-item.active {
+  color: #F8FAFC;
+}
+
+[data-bs-theme="dark"] .breadcrumb-item + .breadcrumb-item::before {
+  color: #64748B;
+}
+
+[data-bs-theme="dark"] .list-group-item {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--body-color) !important;
+}
+
+/* --------------------------------------------------------------------------
+   9. Badges & Buttons
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .badge.bg-white {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: var(--primary) !important;
+}
+
+[data-bs-theme="dark"] .badge.bg-warning {
+  background-color: rgba(245, 158, 11, 0.2) !important;
+  color: #FBBF24 !important;
+}
+
+[data-bs-theme="dark"] .badge.bg-success {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+  color: #34D399 !important;
+}
+
+[data-bs-theme="dark"] .badge.bg-info {
+  background-color: rgba(59, 130, 246, 0.2) !important;
+  color: #60A5FA !important;
+}
+
+[data-bs-theme="dark"] .badge.bg-danger {
+  background-color: rgba(239, 68, 68, 0.2) !important;
+  color: #F87171 !important;
+}
+
+[data-bs-theme="dark"] .btn-white {
+  background-color: #1E293B;
+  color: #F8FAFC;
+  border: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .btn-white:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+[data-bs-theme="dark"] .btn-outline-secondary {
+  color: #CBD5E1;
+  border-color: #475569;
+}
+
+[data-bs-theme="dark"] .btn-outline-secondary:hover {
+  background-color: #334155;
+  color: #FFFFFF;
+  border-color: #334155;
+}
+
+[data-bs-theme="dark"] .btn-icon-round {
+  background-color: #1E293B;
+  color: #CBD5E1;
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .btn-icon-round:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+/* --------------------------------------------------------------------------
+   10. Admin Dark Mode
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .admin-body,
+[data-bs-theme="dark"] .admin-main {
+  background-color: #080B12;
+}
+
+[data-bs-theme="dark"] .admin-topbar,
+[data-bs-theme="dark"] .admin-sidebar,
+[data-bs-theme="dark"] .stat-kpi-card {
+  background-color: #151E2E !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-bs-theme="dark"] .admin-nav-link {
+  color: #94A3B8;
+}
+
+[data-bs-theme="dark"] .admin-nav-link:hover,
+[data-bs-theme="dark"] .admin-nav-link.active {
+  background-color: rgba(255, 107, 53, 0.15);
+  color: var(--primary);
+}
+
+/* --------------------------------------------------------------------------
+   11. Footer Dark Mode
+   -------------------------------------------------------------------------- */
+[data-bs-theme="dark"] .site-footer {
+  background-color: #080C16;
+  border-top: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .footer-newsletter-box {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.15) 0%, rgba(42, 157, 143, 0.1) 100%), #0F172A;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .footer-newsletter-box .form-control {
+  background-color: #1E293B !important;
+  color: #F8FAFC !important;
+}
+
+[data-bs-theme="dark"] .footer-newsletter-box .input-group-text {
+  background-color: #1E293B !important;
+}

@@ -1,0 +1,217 @@
+/* ==========================================================================
+   PAW HAVEN - RESPONSIVE STYLESHEET
+   File: assets/css/responsive.css
+   ========================================================================== */
+
+/* Large screens (>= 1200px) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1180px;
+  }
+}
+
+/* Extra large screens (>= 1400px) */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+/* Medium to Desktop screens (<= 991.98px) */
+@media (max-width: 991.98px) {
+  .site-header .navbar-collapse {
+    background-color: var(--card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    padding: 1.25rem;
+    margin-top: 1rem;
+    border: 1px solid var(--border-color);
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.5rem 0.75rem !important;
+  }
+
+  .hero-shop {
+    padding: 3.5rem 0 2.5rem;
+    text-align: center;
+  }
+
+  .hero-float-card {
+    display: none;
+  }
+
+  .hero-image-main {
+    height: 380px;
+    margin-top: 2rem;
+  }
+
+  .product-actions {
+    right: 10px;
+    opacity: 1;
+  }
+
+  /* Admin Responsive */
+  .admin-sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1050;
+    margin-left: -260px;
+    box-shadow: var(--shadow-xl);
+  }
+
+  .admin-sidebar.show {
+    margin-left: 0;
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    z-index: 1045;
+    display: none;
+  }
+
+  .sidebar-backdrop.show {
+    display: block;
+  }
+}
+
+/* Tablets & Mobile (<= 767.98px) */
+@media (max-width: 767.98px) {
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  .hero-image-main {
+    height: 280px;
+  }
+
+  .promo-banner {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .promo-banner-img {
+    margin: 1.5rem auto 0;
+    max-width: 360px;
+    height: 290px;
+  }
+
+  .offcanvas-cart {
+    width: 100% !important;
+  }
+
+  .pricing-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .admin-topbar {
+    padding: 0.75rem 1rem;
+  }
+
+  .admin-content {
+    padding: 1rem;
+  }
+}
+
+/* Small mobile (<= 575.98px) */
+@media (max-width: 575.98px) {
+  .site-header {
+    padding-top: 0.15rem;
+    padding-bottom: 0.15rem;
+  }
+
+  .site-header .container {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .navbar {
+    min-height: 56px;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
+
+  .navbar-brand {
+    margin-right: 0.25rem;
+  }
+
+  .navbar-brand-logo {
+    height: 32px;
+    max-width: 115px;
+  }
+
+  .header-actions-wrap {
+    gap: 0.25rem !important;
+  }
+
+  .header-action-btn {
+    width: 33px;
+    height: 33px;
+    font-size: 0.85rem;
+  }
+
+  .rtl-badge {
+    font-size: 0.65rem;
+  }
+
+  .header-action-badge {
+    top: -3px;
+    right: -3px;
+    font-size: 0.6rem;
+    padding: 0.15rem 0.35rem;
+  }
+
+  .navbar-toggler {
+    padding: 0.15rem !important;
+  }
+
+  .navbar-toggler i {
+    font-size: 1.5rem !important;
+  }
+
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.88rem;
+  }
+
+  .stat-number {
+    font-size: 2.2rem;
+  }
+
+  .stat-kpi-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .promo-banner-img {
+    max-width: 100%;
+    height: 250px;
+  }
+
+  .blog-thumb-wrap {
+    height: 210px;
+  }
+}
+
+/* Extra small mobile (<= 360px) */
+@media (max-width: 360px) {
+  .navbar-brand-logo {
+    height: 28px;
+    max-width: 90px;
+  }
+
+  .header-action-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 0.78rem;
+  }
+
+  .header-actions-wrap {
+    gap: 0.15rem !important;
+  }
+}

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Pet Grooming & Spa - Paw Haven's premier fear-free styling, botanical hydro-baths and coat therapy.">
+  <title>Luxury Pet Grooming & Spa - Paw Haven</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg">
+  <link rel="shortcut icon" href="assets/images/logo/favicon.svg" type="image/x-icon">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.svg">
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Theme Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. HEADER / NAVBAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light py-2">
+        <!-- Paw Haven Brand Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="assets/images/logo/logo.svg" alt="Paw Haven" class="navbar-brand-logo" width="165" height="42">
+        </a>
+
+        <!-- Top Header Action Controls (Fixed & Always Visible on Top in Mobile & Desktop) -->
+        <div class="header-actions-wrap d-flex align-items-center gap-1 gap-sm-2 order-lg-3 ms-auto ms-lg-0">
+          <!-- Search Trigger -->
+          <a href="shop.html" class="header-action-btn" title="Search Products" aria-label="Search Products">
+            <i class="bi bi-search"></i>
+          </a>
+
+          <!-- Cart Offcanvas Trigger -->
+          <button type="button" class="header-action-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" title="Shopping Cart" aria-label="Shopping Cart">
+            <i class="bi bi-bag"></i>
+            <span class="header-action-badge cart-badge-count">2</span>
+          </button>
+
+          <!-- RTL / LTR Toggle -->
+          <button type="button" class="header-action-btn rtl-toggle-btn" title="Toggle RTL / LTR" aria-label="Toggle RTL / LTR">
+            <span class="rtl-badge">RTL</span>
+          </button>
+
+          <!-- Dark / Light Theme Toggle -->
+          <button type="button" class="header-action-btn theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+
+          <!-- User Sign In (Desktop / Tablet) -->
+          <a href="login.html" class="btn btn-primary btn-sm rounded-pill px-3 ms-1 d-none d-md-inline-flex align-items-center" title="Sign In">
+            <i class="bi bi-person-fill me-1"></i>
+            <span>Sign In</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle Button (Positioned at the end of the top row) -->
+          <button class="navbar-toggler border-0 shadow-none p-1 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+
+        <!-- Navigation Links Dropdown Menu -->
+        <div class="collapse navbar-collapse order-lg-2" id="navbarMain">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="index.html"><i class="bi bi-shop me-2"></i> Home 1 - Pet Store</a></li>
+                <li><a class="dropdown-item " href="index-2.html"><i class="bi bi-heart-pulse me-2"></i> Home 2 - Pet Care &amp; Vet</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="services.html"><i class="bi bi-grid me-2"></i> All Services</a></li>
+                <li><a class="dropdown-item active" href="service-details.html"><i class="bi bi-scissors me-2"></i> Service Details</a></li>
+                <li><a class="dropdown-item" href="pricing.html"><i class="bi bi-tags me-2"></i> Service Pricing</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="shop.html"><i class="bi bi-bag-check me-2"></i> Product Catalog</a></li>
+                <li><a class="dropdown-item " href="product-details.html"><i class="bi bi-file-earmark-text me-2"></i> Product Details</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link " href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+          </ul>
+
+          <!-- Mobile Sign In Button Inside Dropdown -->
+          <div class="d-md-none pt-2 border-top mt-2">
+            <a href="login.html" class="btn btn-primary w-100 rounded-pill py-2" title="Sign In">
+              <i class="bi bi-person-fill me-1"></i> Sign In / Register
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <section class="bg-gray-100 py-5">
+    <div class="container text-center">
+      <h1 class="fw-extrabold mb-2" id="sd-hero-title">Luxury Pet Grooming &amp; Spa</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-center mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+          <li class="breadcrumb-item active" id="sd-breadcrumb-active" aria-current="page">Grooming &amp; Spa</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Service Details Content -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Main Service Content Column -->
+        <div class="col-lg-8">
+          <div class="mb-4">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1000&q=80" alt="Service Photo" id="sd-image" class="img-fluid rounded-4 shadow-md w-100" style="height: 420px; object-fit: cover; object-position: center;">
+          </div>
+
+          <div class="section-title-tag mb-2" id="sd-category-tag"><i class="bi bi-heart-pulse-fill"></i> Certified Fear-Free</div>
+          <h2 class="fw-bold mb-3" id="sd-title">Pamper Your Pet with Certified Fear-Free Luxury Grooming</h2>
+          <p class="lead text-muted mb-4" id="sd-lead">
+            At Paw Haven, grooming is not just about looking wonderful—it is an essential pillar of your pet's physical comfort and dermatological health. Our Master Stylists treat every furry guest to a serene, stress-free spa experience.
+          </p>
+
+          <div id="sd-description-paragraphs" class="text-muted mb-4">
+            <p>Our full-service grooming sessions encompass precision hand-scissoring tailored to your pet's breed standard, therapeutic warm botanical baths, de-matting undercoat treatments, and sanitary hygiene clipping.</p>
+            <p>We strictly adhere to fear-free handling protocols. Each session includes aromatherapy diffusers, gentle positive reinforcement treats, and low-stress drying techniques to ensure a calm, blissful experience.</p>
+          </div>
+
+          <!-- Key Benefits -->
+          <h3 class="h4 fw-bold mb-3">Key Benefits of This Service</h3>
+          <div class="row g-3 mb-4" id="sd-benefits-container">
+            <div class="col-sm-6">
+              <div class="p-3 bg-gray-100 rounded-3 d-flex align-items-center gap-3 h-100">
+                <i class="bi bi-check2-circle text-primary fs-3 flex-shrink-0"></i>
+                <span class="fw-semibold">Organic Hypoallergenic Shampoos</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-gray-100 rounded-3 d-flex align-items-center gap-3 h-100">
+                <i class="bi bi-check2-circle text-primary fs-3 flex-shrink-0"></i>
+                <span class="fw-semibold">De-shedding &amp; Coat Undercoat Care</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-gray-100 rounded-3 d-flex align-items-center gap-3 h-100">
+                <i class="bi bi-check2-circle text-primary fs-3 flex-shrink-0"></i>
+                <span class="fw-semibold">Ear Plucking &amp; Gentle Hygiene Clean</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-gray-100 rounded-3 d-flex align-items-center gap-3 h-100">
+                <i class="bi bi-check2-circle text-primary fs-3 flex-shrink-0"></i>
+                <span class="fw-semibold">Nail Buffing &amp; Pad Moisturizer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Step Process -->
+          <h3 class="h4 fw-bold mb-4 mt-5">Our 4-Step Care Journey</h3>
+          <div class="row g-4 mb-5" id="sd-process-container">
+            <div class="col-sm-6 col-md-3 text-center">
+              <div class="p-3 bg-primary-light rounded-4 mb-3 d-inline-block text-primary">
+                <i class="bi bi-search fs-2"></i>
+              </div>
+              <h5 class="fw-bold">1. Coat Exam</h5>
+              <p class="text-muted small">Skin &amp; fur assessment to pick the perfect botanical formulation.</p>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+              <div class="p-3 bg-secondary-light rounded-4 mb-3 d-inline-block text-secondary">
+                <i class="bi bi-droplet-half fs-2"></i>
+              </div>
+              <h5 class="fw-bold">2. Hydro-Bath</h5>
+              <p class="text-muted small">Warm temperature-controlled hydro-massage bath with blueberry facial.</p>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+              <div class="p-3 bg-primary-light rounded-4 mb-3 d-inline-block text-primary">
+                <i class="bi bi-scissors fs-2"></i>
+              </div>
+              <h5 class="fw-bold">3. Breed Styling</h5>
+              <p class="text-muted small">Hand-scissored haircut tailored to breed standard or custom style.</p>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+              <div class="p-3 bg-secondary-light rounded-4 mb-3 d-inline-block text-secondary">
+                <i class="bi bi-stars fs-2"></i>
+              </div>
+              <h5 class="fw-bold">4. Finishing Touch</h5>
+              <p class="text-muted small">Aromatherapy mist, organic dental treat, and bandana.</p>
+            </div>
+          </div>
+
+          <!-- What's Included -->
+          <div class="p-4 bg-gray-100 rounded-4 mb-5" id="sd-included-box">
+            <h4 class="fw-bold mb-3"><i class="bi bi-patch-check-fill text-secondary me-2"></i> What's Included in Every Session</h4>
+            <ul class="list-unstyled row g-2 mb-0" id="sd-included-list">
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Full body organic shampoo bath &amp; blow-dry</li>
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Custom hand-scissored haircut &amp; breed styling</li>
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Ear canal flushing &amp; gentle hair clearing</li>
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Nail trimming, filing &amp; paw pad balm</li>
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Anal gland expression upon request</li>
+              <li class="col-sm-6 d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill text-success"></i> Complimentary organic dental chew &amp; bandana</li>
+            </ul>
+          </div>
+
+          <!-- Service FAQs -->
+          <h3 class="h4 fw-bold mb-3">Frequently Asked Questions</h3>
+          <div class="accordion mb-5" id="sd-faq-accordion">
+            <div class="accordion-item border rounded-3 mb-2 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#sf1">
+                  How often should my dog or cat receive a full groom?
+                </button>
+              </h2>
+              <div id="sf1" class="accordion-collapse collapse show" data-bs-parent="#sd-faq-accordion">
+                <div class="accordion-body text-muted">
+                  Most long-coated breeds benefit from professional grooming every 4 to 6 weeks. Short-haired breeds typically thrive on baths every 6 to 8 weeks to maintain skin oils and minimize shedding.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border rounded-3 mb-2 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#sf2">
+                  What if my pet is extremely nervous or anxious?
+                </button>
+              </h2>
+              <div id="sf2" class="accordion-collapse collapse" data-bs-parent="#sd-faq-accordion">
+                <div class="accordion-body text-muted">
+                  All our stylists are Fear-Free certified. We use pheromone aromatherapy diffusers, gentle positive reinforcement treats, and take frequent relaxation pauses to keep your pet calm.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar / Booking Column -->
+        <div class="col-lg-4">
+          <div class="card border-0 shadow-lg rounded-4 p-4 bg-white sticky-top" style="top: 90px; z-index: 10;">
+            <div class="text-center mb-3">
+              <span class="badge bg-primary-light text-primary fw-bold px-3 py-2 rounded-pill mb-2" id="sd-booking-badge">Instant Booking</span>
+              <h4 class="fw-bold mb-1" id="sd-booking-title">Book This Service</h4>
+              <p class="text-muted small">Starting from <span class="text-primary fw-bold fs-5" id="sd-booking-price">₹899</span></p>
+            </div>
+
+            <form class="needs-validation" id="sd-booking-form" novalidate>
+              <div class="mb-3">
+                <label class="form-label">Owner Name</label>
+                <input type="text" class="form-control" placeholder="Full name" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Phone</label>
+                <input type="tel" class="form-control" placeholder="+1 (555) 000-0000" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Pet Breed &amp; Weight</label>
+                <input type="text" class="form-control" placeholder="e.g. Golden Retriever (28kg)" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Select Package</label>
+                <select class="form-select" id="sd-package-select" required>
+                  <option value="bath">Hydro-Bath &amp; Nails (₹899)</option>
+                  <option value="full">Full Spa &amp; Haircut (₹1,499)</option>
+                  <option value="vip">VIP Royal Deluxe Spa (₹2,299)</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Appointment Date</label>
+                <input type="date" class="form-control" required>
+              </div>
+              <button type="submit" class="btn btn-primary w-100 py-3 fw-bold">
+                <i class="bi bi-calendar-check-fill me-1"></i> Book Appointment
+              </button>
+            </form>
+
+            <div class="mt-4 pt-3 border-top text-center">
+              <div class="text-muted small mb-2">Prefer to speak with our care team?</div>
+              <a href="tel:+18005550199" class="fw-bold text-dark text-decoration-none">
+                <i class="bi bi-telephone-fill text-primary me-1"></i> +1 (800) 555-0199
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       RELATED CARE SERVICES
+       ========================================================================= -->
+  <section class="section-padding bg-gray-100" id="sd-related-section">
+    <div class="container">
+      <div class="row justify-content-between align-items-end mb-5">
+        <div class="col-lg-6">
+          <div class="section-title-tag secondary-tag"><i class="bi bi-stars"></i> Comprehensive Care</div>
+          <h2 class="fw-bold">Related Care Services</h2>
+          <p class="text-muted mb-0">Complementary wellness, grooming, and healthcare solutions for your pet.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <a href="services.html" class="btn btn-outline-secondary">
+            View All 10+ Services <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="row g-4" id="sd-related-services-row">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SITE FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter-box p-4 p-md-5 mb-5 position-relative overflow-hidden shadow-sm">
+        <div class="row align-items-center g-4 position-relative z-1">
+          <div class="col-lg-6">
+            <div class="d-flex align-items-center gap-3">
+              <div class="footer-newsletter-icon d-none d-sm-flex align-items-center justify-content-center bg-primary text-white rounded-circle flex-shrink-0" style="width: 56px; height: 56px; font-size: 1.5rem;">
+                <i class="bi bi-envelope-paper-heart-fill"></i>
+              </div>
+              <div>
+                <h3 class="fw-extrabold mb-1 text-heading">Subscribe to Our Newsletter</h3>
+                <p class="text-muted mb-0">Join over 25,000+ pet parents for weekly wellness tips, deals &amp; exclusive perks.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <form class="newsletter-form" novalidate>
+              <div class="input-group">
+                <span class="input-group-text bg-white border-0 text-muted ps-3"><i class="bi bi-envelope-fill text-primary"></i></span>
+                <input type="email" class="form-control border-0 py-3 ps-2" placeholder="Enter your email address..." required aria-label="Enter your email address">
+                <button class="btn btn-primary px-4 fw-bold" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Footer Columns -->
+      <div class="row g-4 mb-5">
+        <!-- Column 1 – Paw Haven -->
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-inline-block mb-3" href="index.html">
+            <img src="assets/images/logo/logo-white.svg" alt="Paw Haven" class="navbar-brand-logo" width="165" height="42" data-static-logo="true">
+          </a>
+          <p class="pe-lg-4 text-muted">Your trusted companion for premium veterinary care, luxury grooming, certified training, and nutritious organic pet supplies crafted with unconditional love.</p>
+          <div class="footer-social d-flex gap-2 mt-4">
+            <a href="https://www.facebook.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://x.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X" title="Twitter/X">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://www.youtube.com/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 – Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5 class="fw-bold text-white mb-3">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right fs-6"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right fs-6"></i> About Us</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right fs-6"></i> Services</a></li>
+            <li><a href="shop.html"><i class="bi bi-chevron-right fs-6"></i> Shop</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right fs-6"></i> Blog</a></li>
+            <li><a href="pricing.html"><i class="bi bi-chevron-right fs-6"></i> Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right fs-6"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 – Our Services -->
+        <div class="col-lg-3 col-md-6 col-6">
+          <h5 class="fw-bold text-white mb-3">Our Services</h5>
+          <ul class="footer-links">
+            <li><a href="service-details.html?service=grooming"><i class="bi bi-chevron-right fs-6"></i> Pet Grooming</a></li>
+            <li><a href="service-details.html?service=training"><i class="bi bi-chevron-right fs-6"></i> Pet Training</a></li>
+            <li><a href="service-details.html?service=veterinary"><i class="bi bi-chevron-right fs-6"></i> Veterinary Care</a></li>
+            <li><a href="service-details.html?service=boarding"><i class="bi bi-chevron-right fs-6"></i> Pet Boarding</a></li>
+            <li><a href="service-details.html?service=walking"><i class="bi bi-chevron-right fs-6"></i> Pet Walking</a></li>
+            <li><a href="service-details.html?service=bathing"><i class="bi bi-chevron-right fs-6"></i> Pet Bathing</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 – Contact Us -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+          <ul class="footer-links">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted">
+              <i class="bi bi-geo-alt-fill text-primary fs-5 mt-1"></i>
+              <span>742 Evergreen Terrace, Manhattan, New York, NY 10001</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-telephone-fill text-primary fs-5"></i>
+              <a href="tel:+18005550199">+1 (800) 555-0199</a>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-envelope-fill text-primary fs-5"></i>
+              <a href="mailto:support@pawhaven.com">support@pawhaven.com</a>
+            </li>
+            <li class="d-flex align-items-start gap-2 mt-3 pt-3 border-top border-secondary border-opacity-25">
+              <i class="bi bi-clock-fill text-primary fs-5 mt-1"></i>
+              <div>
+                <span class="d-block fw-semibold text-white">Opening Hours:</span>
+                <small class="text-muted d-block">Mon - Sat: 8:00 AM - 8:00 PM</small>
+                <small class="text-muted d-block">Sun: 9:00 AM - 6:00 PM</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>&copy; 2026 Paw Haven. All Rights Reserved.</div>
+        <div class="d-flex gap-3">
+          <a href="about.html" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="about.html" class="text-muted text-decoration-none">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Cart -->
+  <div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold"><i class="bi bi-bag-check-fill text-primary me-2"></i> Cart (<span class="cart-badge-count">2</span>)</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="offcanvas-cart-items" class="flex-grow-1 overflow-auto"></div>
+      <div id="offcanvas-cart-footer" class="border-top pt-3 mt-auto">
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal:</span>
+          <span class="fw-bold" id="offcanvas-cart-subtotal">₹4,398</span>
+        </div>
+        <a href="shop.html" class="btn btn-primary w-100">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="btn-back-to-top" id="backToTopBtn"><i class="bi bi-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
