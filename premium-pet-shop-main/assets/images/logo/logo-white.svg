@@ -5,7 +5,7 @@
       <stop offset="100%" stop-color="#FF8C5A" />
     </linearGradient>
     <filter id="shadowWhite" x="-10%" y="-10%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.3"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#FF6B35" flood-opacity="0.25"/>
     </filter>
   </defs>
 

@@ -364,6 +364,14 @@ img {
   transition: transform 0.2s ease;
 }
 
+.navbar-brand-logo.logo-dark {
+  display: none !important;
+}
+
+.navbar-brand-logo.logo-light {
+  display: inline-block !important;
+}
+
 .navbar-brand:hover .navbar-brand-logo {
   transform: scale(1.02);
 }

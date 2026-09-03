@@ -50,10 +50,14 @@
   function updateLogos(theme) {
     const brandLogos = document.querySelectorAll('.navbar-brand-logo:not([data-static-logo])');
     brandLogos.forEach(img => {
+      // If element is managed via CSS .logo-light / .logo-dark, skip JS swap
+      if (img.classList.contains('logo-light') || img.classList.contains('logo-dark')) {
+        return;
+      }
       const currentSrc = img.getAttribute('src');
       if (!currentSrc) return;
       if (theme === THEME_DARK) {
-        if (currentSrc.includes('logo.svg')) {
+        if (currentSrc.includes('logo.svg') && !currentSrc.includes('logo-white.svg')) {
           img.setAttribute('src', currentSrc.replace('logo.svg', 'logo-white.svg'));
         }
       } else {
@@ -67,9 +71,10 @@
   // Apply theme immediately before render to avoid flash of light theme
   const initialTheme = getPreferredTheme();
   document.documentElement.setAttribute('data-bs-theme', initialTheme);
+  updateLogos(initialTheme);
 
-  // Initialize theme on DOM ready
-  document.addEventListener('DOMContentLoaded', function () {
+  // Initialize theme on DOM ready or immediately if already loaded
+  function initTheme() {
     applyTheme(getPreferredTheme());
 
     // Bind click events on all theme toggle buttons
@@ -82,7 +87,22 @@
         applyTheme(newTheme);
       }
     });
-  });
+
+    // Listen to system theme preference changes if user hasn't set an explicit preference
+    if (window.matchMedia) {
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+        if (!localStorage.getItem(STORAGE_KEY)) {
+          applyTheme(e.matches ? THEME_DARK : THEME_LIGHT);
+        }
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTheme);
+  } else {
+    initTheme();
+  }
 
   // Export for global access if needed
   window.PawHavenTheme = {

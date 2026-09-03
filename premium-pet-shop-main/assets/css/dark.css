@@ -133,6 +133,14 @@
   color: #F8FAFC !important;
 }
 
+[data-bs-theme="dark"] .navbar-brand-logo.logo-dark {
+  display: inline-block !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand-logo.logo-light {
+  display: none !important;
+}
+
 [data-bs-theme="dark"] .navbar-nav .nav-link {
   color: #CBD5E1;
 }
